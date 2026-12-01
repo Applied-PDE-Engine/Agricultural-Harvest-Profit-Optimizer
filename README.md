@@ -21,18 +21,19 @@ A farm currently has **100 tons** of ripe crops, with a market price of **120,00
 
 ## 2. Mathematical Formulation (Modeling Steps)
 
-1. **Define the Decision Variable:**  
+1. **Define the Decision Variable:**
+2. $$
    Let \(x \ge 0\) represent the waiting time in weeks before harvesting.
 
-2. **Model the Changing Quantities:**  
+3. **Model the Changing Quantities:**  
    - Crop Mass: \(M(x) = M_0 + \Delta M \cdot x\)  
    - Price per Ton: \(P(x) = P_0 - \Delta P \cdot x\)
 
-3. **Construct the Objective Function:**  
+4. **Construct the Objective Function:**  
    Total revenue \(f(x)\) is the product of price and mass:
    \[f(x) = (P_0 - \Delta P \cdot x)(M_0 + \Delta M \cdot x)\]
 
-4. **Solve Using Differential Calculus:**  
+5. **Solve Using Differential Calculus:**  
    To find the maximum revenue, we compute the first derivative \(f'(x)\) and set it to zero:
    \[f'(x) = -\Delta P(M_0 + \Delta M \cdot x) + \Delta M(P_0 - \Delta P \cdot x) = 0\]
    
@@ -41,7 +42,7 @@ A farm currently has **100 tons** of ripe crops, with a market price of **120,00
 
    - If \(x_0 \le 0\): Waiting leads to financial loss; the optimal decision is to **sell immediately**.
    - If \(x_0 > 0\): Waiting **\(x_0\) weeks** yields the maximum possible revenue.
-
+$$
 ---
 
 ## 3. How to Build & Run
